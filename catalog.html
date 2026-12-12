@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KumoBloom - Каталог</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/></svg></div>
+                KumoBloom
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html" class="active">Каталог</a></li>
+                </ul>
+            </nav>
+            <div class="nav-right" id="authContainer"></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="section-header" style="margin-top: 40px;">
+            <div>
+                <span class="section-label">Все тайтлы</span>
+                <h2 class="section-title">Каталог</h2>
+            </div>
+        </div>
+
+        <!-- ПОИСК -->
+        <div class="search-container">
+            <input type="text" id="catalogSearch" class="search-input" placeholder="Поиск по названию или жанру...">
+        </div>
+
+        <div class="featured-grid">
+            <div class="featured-card" onclick="window.location.href='series.html'">
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=600&auto=format&fit=crop" alt="1"><div class="card-tag">Повседневность</div></div>
+                <div class="card-content"><h3>Чайный домик под луной</h3><p>Тихая кофейня.</p></div>
+            </div>
+            <div class="featured-card" onclick="window.location.href='series.html'">
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?q=80&w=600&auto=format&fit=crop" alt="2"><div class="card-tag">Романтика</div></div>
+                <div class="card-content"><h3>Академия лепестков</h3><p>Бесконечное лето.</p></div>
+            </div>
+            <div class="featured-card" onclick="window.location.href='series.html'">
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1528164344705-47542687000d?q=80&w=600&auto=format&fit=crop" alt="3"><div class="card-tag">Фэнтези</div></div>
+                <div class="card-content"><h3>Плывущие фонарики</h3><p>Хранитель облаков.</p></div>
+            </div>
+            <div class="featured-card" onclick="window.location.href='series.html'">
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=600&auto=format&fit=crop" alt="4"><div class="card-tag">Драма</div></div>
+                <div class="card-content"><h3>Огни Токио</h3><p>Жизнь в мегаполисе.</p></div>
+            </div>
+            <div class="featured-card" onclick="window.location.href='series.html'">
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?q=80&w=600&auto=format&fit=crop" alt="5"><div class="card-tag">Мистика</div></div>
+                <div class="card-content"><h3>Шепот леса</h3><p>Древние духи.</p></div>
+            </div>
+            <div class="featured-card" onclick="window.location.href='series.html'">
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=600&auto=format&fit=crop" alt="6"><div class="card-tag">Романтика</div></div>
+                <div class="card-content"><h3>Летний бриз</h3><p>Каникулы на море.</p></div>
+            </div>
+        </div>
+    </main>
+    <footer>© 2025 KumoBloom. Создано с любовью.</footer>
+    <script src="script.js"></script>
+</body>
+</html>

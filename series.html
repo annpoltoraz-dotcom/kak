@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KumoBloom - Чайный домик под луной</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/></svg></div>
+                KumoBloom
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                </ul>
+            </nav>
+            <div class="nav-right" id="authContainer"></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container" style="padding-top: 40px; padding-bottom: 40px;">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="section-label">Повседневность • 2024</div>
+                    <h1>Чайный домик под луной</h1>
+                    <p>Тихая кофейня, открытая только с наступлением сумерек, и постоянные посетители, которые возвращаются снова и снова.</p>
+                    <div class="hero-buttons">
+                        <!-- Ссылка на рабочее видео W3Schools -->
+                        <button class="btn-primary" onclick="openVideo('https://www.w3schools.com/html/mov_bbb.mp4', 'Чайный домик под луной: Эпизод 1')">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Смотреть 1 серию
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=800&auto=format&fit=crop" alt="Чайный домик">
+                </div>
+            </div>
+        </section>
+
+        <section class="container" style="padding-bottom: 60px;">
+            <h2 class="section-title" style="margin-bottom: 20px;">Список эпизодов</h2>
+            
+            <!-- Эпизод 1 (Видео W3Schools) -->
+            <div class="featured-card" style="display: flex; align-items: center; padding: 15px; height: auto; margin-bottom: 15px;" 
+                 onclick="openVideo('https://www.w3schools.com/html/mov_bbb.mp4', 'Эпизод 1: Первый гость')">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=150&auto=format&fit=crop" style="width: 120px; height: 70px; object-fit: cover; border-radius: 8px; margin-right: 20px;">
+                <div>
+                    <h3 style="font-size: 1.1rem; margin-bottom: 5px;">Эпизод 1: Первый гость</h3>
+                    <p style="color: var(--text-muted);">24 мин</p>
+                </div>
+            </div>
+
+            <!-- Эпизод 2 (Видео Jellyfish) -->
+            <div class="featured-card" style="display: flex; align-items: center; padding: 15px; height: auto;" 
+                 onclick="openVideo('https://test-videos.co.uk/vids/jellyfish/mp4/h264/360/Jellyfish_360_10s_1MB.mp4', 'Эпизод 2: Дождливый вечер')">
+                <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?q=80&w=150&auto=format&fit=crop" style="width: 120px; height: 70px; object-fit: cover; border-radius: 8px; margin-right: 20px;">
+                <div>
+                    <h3 style="font-size: 1.1rem; margin-bottom: 5px;">Эпизод 2: Дождливый вечер</h3>
+                    <p style="color: var(--text-muted);">24 мин</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>© 2025 KumoBloom. Создано с любовью.</footer>
+    <script src="script.js"></script>
+</body>
+</html>

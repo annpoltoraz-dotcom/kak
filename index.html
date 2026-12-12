@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KumoBloom - Главная</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/></svg></div>
+                KumoBloom
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                </ul>
+            </nav>
+            <div class="nav-right" id="authContainer"></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="section-label">Весенний сезон 2025</div>
+                    <h1>Погрузитесь в истории, похожие на <span>легкий бриз</span></h1>
+                    <p>Нежное повседневное, мечтательное фэнтези и тихая романтика — всё в одном месте.</p>
+                    <div class="hero-buttons">
+                        <!-- Ссылка на рабочее видео W3Schools -->
+                        <button class="btn-primary" onclick="openVideo('https://www.w3schools.com/html/mov_bbb.mp4', 'Трейлер: Весенний сезон 2025')">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Начать просмотр
+                        </button>
+                        <a href="catalog.html" class="btn-secondary">Каталог</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?q=80&w=800&auto=format&fit=crop" alt="Сакура">
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="section-header">
+                <div>
+                    <span class="section-label">Рекомендуем</span>
+                    <h2 class="section-title">Мягкие истории</h2>
+                </div>
+                <a href="catalog.html" class="view-all">Смотреть все →</a>
+            </div>
+            <div class="featured-grid">
+                <div class="featured-card" onclick="window.location.href='series.html'">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=600&auto=format&fit=crop" alt="Чайный домик">
+                        <div class="card-tag">Повседневность</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Чайный домик под луной</h3>
+                        <p>Тихая кофейня, открытая только ночью.</p>
+                    </div>
+                </div>
+                <div class="featured-card" onclick="window.location.href='series.html'">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?q=80&w=600&auto=format&fit=crop" alt="Сакура">
+                        <div class="card-tag">Романтика</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Академия лепестков</h3>
+                        <p>Двое студентов и бесконечное лето.</p>
+                    </div>
+                </div>
+                <div class="featured-card" onclick="window.location.href='series.html'">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?q=80&w=600&auto=format&fit=crop" alt="Пагода">
+                        <div class="card-tag">Фэнтези</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Плывущие фонарики</h3>
+                        <p>Хранитель облаков следует за фонариками.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>© 2025 KumoBloom. Создано с любовью.</footer>
+    <script src="script.js"></script>
+</body>
+</html>
